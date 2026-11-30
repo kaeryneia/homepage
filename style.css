@@ -62,6 +62,7 @@ h6 {
 
 #Wrapper {
     font-family: "JetBrainsMono";
+    background-color: #f0f3fd;
     color: #78c;
     min-height: 100vh;
     display: flex;

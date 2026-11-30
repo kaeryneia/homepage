@@ -1,0 +1,100 @@
+/*
+Josh's Custom CSS Reset
+https://www.joshwcomeau.com/css/custom-css-reset/
+*/
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    /* border: 1px solid red; */
+}
+
+body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+}
+
+#root,
+#__next {
+    isolation: isolate;
+}
+
+/* END CSS RESET */
+
+@font-face {
+    font-family: "JetBrainsMono";
+    src: url('./resources/fonts/JetBrainsMono.ttf');
+}
+
+a {
+    color: #f2f3f4;
+    text-decoration: none;
+    width: 100%;
+    font-size: 24px;
+    text-align: center;
+}
+
+#Main {
+    font-family: "JetBrainsMono";
+    background-image: url("../resources/images/orangeblur.png");
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.wLinks {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 100px;
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #5e01201d;
+    min-width: 150px;
+    min-height: 60px;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(66, 4, 4, 0.081);
+}
+
+.link:hover {
+    background-color: #371f1592;
+}

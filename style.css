@@ -60,6 +60,12 @@ h6 {
     src: url('./resources/fonts/JetBrainsMono.ttf');
 }
 
+a {
+    color: #f0f3fd;
+    text-decoration: none;
+    width: 100%;
+}
+
 #Wrapper {
     font-family: "JetBrainsMono";
     background-color: #f0f3fd;
@@ -75,7 +81,7 @@ h6 {
 
 #Header {
     background-color: #2b2b2b;
-    color: white;
+    color: #f0f3fd;
     display: flex;
     flex-direction: row;
     align-items: center;
